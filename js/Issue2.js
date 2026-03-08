@@ -57,7 +57,7 @@ function displayAllIssue(data) {
         })
 
         issueCardContainer.innerHTML += `
-        <div class="bg-white rounded-2xl shadow ${borderColor} p-9">
+        <div class="bg-white rounded-2xl shadow ${borderColor} p-9 cursor-pointer hover:shadow-lg transition-shadow" onclick="loadModalData(${element.id})">
 
             <div class="flex justify-between mb-3">
                 <img src="${img}" alt="status">
