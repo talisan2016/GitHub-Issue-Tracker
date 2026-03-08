@@ -1,34 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-       <!-- daisy ui tailwind -->
-     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-<!-- icon -->
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
- <!-- fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
-<style>
-    *{
-         font-family: "Geist", sans-serif;
-    }
-</style>
+    <title>GitHub Issue Tracker</title>
+
+    <!-- DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            font-family: "Geist", sans-serif;
+        }
+    </style>
 </head>
-<body>
+
+<body class="bg-gray-100">
+
+   
     <header class="container mx-auto mt-8 flex justify-between shadow pb-4">
-        <div class="flex">
-            <img src="./assets/github-logo.png" alt="" class="w-9 h-9">
+        <div class="flex items-center">
+            <img src="./assets/github-logo.png" class="w-9 h-9">
             <h1 class="font-semibold text-[24px] ml-2">GitHub Issues Tracker</h1>
         </div>
-        <div>
-            <input id="search-btn" type="text" class="w-[300px] h-11 border-gray-500 rounded" placeholder="Search issues...">
-            <button class="w-[131px] h-11 text-white bg-blue-800"> <i class="fa-solid fa-plus"></i> New Issue</button>
+
+        <div class="flex items-center gap-2">
+            <input id="search-btn" type="text"
+                class="w-[300px] h-11 border-gray-500 border rounded px-3" placeholder="Search issues...">
+            <button id="newIssue" class="w-[131px] h-11 text-white bg-blue-800 rounded flex items-center justify-center gap-1">
+                <i class="fa-solid fa-plus"></i> New Issue
+            </button>
         </div>
     </header>
+
+   
+    <main class="container mx-auto mt-12">
+
+        
+        <div class="flex gap-3">
+            <button id="all-btn" class="filter-btn w-[131px] h-11 text-white bg-blue-800 rounded">ALL</button>
+            <button id="open-btn" class="filter-btn w-[131px] h-11 bg-gray-300 rounded">Open</button>
+            <button id="closed-btn" class="filter-btn w-[131px] h-11 bg-gray-300 rounded">Closed</button>
+        </div>
+
+        
+        <div class="mt-12 flex justify-between items-center">
+
+            <div class="flex items-center">
+                <img src="./assets/Aperture.png" class="w-13 h-13 mr-2">
+                <div>
+                    <h1 class="font-semibold text-[20px]">
+                        <span id="count-issue">0</span> Issues
+                    </h1>
+                    <p class="text-[#64748B]">Track and manage your project issues</p>
+                </div>
+            </div>
+
+            <div class="flex gap-3">
+                <p class="font-medium">
+                    <i class="fa-solid fa-circle text-green-800"></i> Open
+                </p>
+                <p class="font-medium">
+                    <i class="fa-solid fa-circle text-violet-700"></i> Closed
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    ]
+    <div id="issue-card-container"class="container mx-auto mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+       
+
+        </div>
+    </div>
+   
+    <script src="./js/Issue2.js"></script>
+   
+
 </body>
+
 </html>

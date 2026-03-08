@@ -6,6 +6,6 @@ singIn.addEventListener('click',(e)=>{
     let userNameValue = userName.value.trim()
     let passwordValue = password.value
     if(userNameValue==='admin' && passwordValue==='admin123'){
-        alert('login success')
+        window.location.href='issue.html'
     }
 })
