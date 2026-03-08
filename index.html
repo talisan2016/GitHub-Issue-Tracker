@@ -20,16 +20,16 @@
 </style>
 </head>
 <body>
-    <main class="w-[520px] bg-white shadow-2xl my-20 mx-auto">
+    <main class="w-[520px] bg-white shadow-2xl my-20 mx-auto rounded-2xl">
             <img src="./assets/github-logo.png" alt="" class="mx-auto pt-12">
             <h1 class="text-center font-semibold text-[24px]">GitHub Issues Tracker</h1>
             <p class="text-center text-[#64748B] mb-10">Sign in to manage your issues</p>
             <form action="" class="w-[456px] mx-auto">
                 <h4 class="font-medium text-[16px]">Username</h4>
-                <input type="text" class="w-full h-12 border-gray-400 rounded p-2 mb-4" placeholder="Enter Username">
+                <input id="user-name" type="text" class="w-full h-12 border-gray-400 rounded p-2 mb-4" placeholder="Enter Username">
                 <h4 class="font-medium text-[16px]">Password</h4>
-                <input type="password" class="w-full h-12 border-gray-400 rounded p-2 mb-4" placeholder="Enter Username">
-                <button class="w-full h-12 text-white bg-blue-800 rounded">Sign In</button>
+                <input id="password" type="password" class="w-full h-12 border-gray-400 rounded p-2 mb-4" placeholder="Enter Username">
+                <button id="sing-in" class="w-full h-12 text-white bg-blue-800 rounded">Sign In</button>
             </form>
          
 <div class="flex items-center my-6">
@@ -54,5 +54,6 @@
   </div>
 </div>
     </main>
+    <script src="./js/login.js"></script>
 </body>
 </html>
